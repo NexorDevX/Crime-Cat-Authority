@@ -1,3 +1,3 @@
 # Crime-Cat-Authority
 
-In development
+Release date: December 25-27
